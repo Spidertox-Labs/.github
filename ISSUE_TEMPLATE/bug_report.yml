@@ -1,0 +1,43 @@
+name: Bug report
+description: Report something broken or behaving unexpectedly.
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! For security vulnerabilities, please follow our [Security Policy](https://github.com/Spidertox-Labs/.github/blob/main/SECURITY.md) instead of posting publicly.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Run ...
+        3. See error ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / commit
+      placeholder: e.g. v0.4.0 / v2.0.18-beta.6
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device / OS / environment
+      placeholder: e.g. Android 15 (arm64), Linux, Windows 11, Chrome
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Paste any relevant error output (remove tokens/secrets first).

@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Guides & Documentation
+    url: https://antitox-code.pages.dev/guide
+    about: Setup instructions, troubleshooting, and feature guides for AntiTox Code.
+  - name: Q&A & Ideas (Discussions)
+    url: https://github.com/Spidertox-Labs/Antitox-Code/discussions
+    about: Ask questions or discuss ideas before opening an issue.
+  - name: Discord Community
+    url: https://discord.gg/TvtxRqtPv
+    about: Chat with the community and get quick help.
+  - name: Telegram Announcements
+    url: https://t.me/spidertoxlabs
+    about: Release notifications and project updates.
