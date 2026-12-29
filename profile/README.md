@@ -32,7 +32,7 @@
 | Product | What it is |
 | :--- | :--- |
 | **[AntiTox Code](https://github.com/Spidertox-Labs/Antitox-Code)** *(formerly Intelli AI)* | Android mobile IDE — Antigravity, Claude Code, OpenCode, and Codex agents, a native Linux terminal, multi-tab code editor, and Browser MCP, entirely on your phone. [Releases](https://github.com/Spidertox-Labs/Antitox-Code/releases) · [Website](https://antitox-code.pages.dev) |
-| **[AntiTox Code for VS Code](https://github.com/Spidertox-Labs/Antitox-vscode-extension)** | The same agents and chat in a VS Code sidebar (or standalone browser UI), with **Connect phone** pairing to the Android app. [Marketplace](https://marketplace.visualstudio.com/items?itemName=spidertox.intelli-vscode-extension) · [Releases](https://github.com/Spidertox-Labs/Antitox-vscode-extension/releases) |
+| **[AntiTox Code for VS Code](https://github.com/Spidertox-Labs/Antitox-vscode-extension)** | The same agents and chat in a VS Code sidebar (or standalone browser UI), with **Connect phone** pairing to the Android app. [Marketplace](https://marketplace.visualstudio.com/items?itemName=spidertox.antitox-vscode-extension) · [Releases](https://github.com/Spidertox-Labs/Antitox-vscode-extension/releases) |
 | **[KSHANA (क्षण)](https://github.com/spidertox/kshana)** | A symbol-based programming language designed for AI coding agents that compiles to native binaries. *(experimental)* |
 | **[LAYA](https://github.com/spidertox/Laya-)** | Open-source Android music player with Liquid Glass UI, synced lyrics, and local/network playback. |
 
